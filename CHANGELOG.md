@@ -7,6 +7,14 @@ and this project follows semantic versioning.
 
 ---
 
+## [3.0.6] - 2026-12-02
+
+### Changed
+- Updated addon interface metadata to Retail 12.1.7 (`## Interface: 120107`). Checked the APIs, events and enums the addon uses against the 12.1.7 client; none were removed or changed. No behavior changes.
+- Bumped addon version to **3.0.6**.
+
+---
+
 ## [3.0.5] - 2026-10-12
 
 ### Changed

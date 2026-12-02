@@ -1,4 +1,4 @@
--- AutoInstanceLog.lua (v3.0.5)
+-- AutoInstanceLog.lua (v3.0.6)
 -- Adds:
 --  - Custom in-game config window (/autolog ui) with tabs + scrolling
 --  - DB versioning + migrations
