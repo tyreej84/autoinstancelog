@@ -2,7 +2,7 @@
 ## Title: Auto Instance Log
 ## Notes: Automatically enables combat logging in dungeons and raids.
 ## Author: Karnytine-Stormrage (joe@tyreenet.com)
-## Version: 3.0.6
+## Version: 3.0.7
 ## SavedVariables: AutoInstanceLogDB
 ## SavedVariablesPerCharacter: AutoInstanceLogCharDB
 

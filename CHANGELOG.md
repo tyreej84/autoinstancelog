@@ -7,6 +7,14 @@ and this project follows semantic versioning.
 
 ---
 
+## [3.0.7] - 2026-12-02
+
+### Fixed
+- Fixed the release package: the 3.0.6 zip stored its paths with backslashes, so updaters on macOS and Linux could unpack the files loose into the AddOns folder and the addon would not load. Same code as the previous version.
+- Bumped addon version to **3.0.7**.
+
+---
+
 ## [3.0.6] - 2026-12-02
 
 ### Changed
